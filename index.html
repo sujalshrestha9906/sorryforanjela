@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>For Anjela — I'm Sorry ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ffdce6;--blue:#dff3ff;--accent:#ff6fa8;--soft:#fff7fb}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Poppins,system-ui;background:linear-gradient(135deg,var(--pink),var(--blue));overflow:hidden;transition:background 2s;}
+.wrap{width:100%;height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.screen{width:100%;max-width:920px;height:620px;border-radius:24px;background:linear-gradient(180deg,rgba(255,255,255,0.8),rgba(255,255,255,0.65));box-shadow:0 20px 50px rgba(9,10,25,0.08);position:relative;overflow:hidden}
+.scene{position:absolute;inset:0;padding:48px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;transition:all 1s ease-in-out;opacity:0;transform:scale(0.95);pointer-events:none;overflow-y:auto;}
+.scene.active{opacity:1;transform:scale(1);pointer-events:auto}
+h1{font-family:Great Vibes,cursive;font-size:44px;margin:0;color:var(--accent);text-shadow:0 0 12px rgba(255,111,160,0.4);animation:heartbeat 1.6s infinite;}
+@keyframes heartbeat{0%,100%{transform:scale(1)}45%{transform:scale(1.08)}70%{transform:scale(1)}}
+p{font-size:18px;color:#403a4a;max-width:500px;margin:20px auto;line-height:1.5}
+.buttons{margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.btn{background:var(--accent);color:white;border:none;padding:12px 18px;border-radius:14px;cursor:pointer;font-weight:600;box-shadow:0 10px 24px rgba(255,111,160,0.14);transition:all 0.3s;}
+.btn:hover{transform:scale(1.08);box-shadow:0 12px 28px rgba(255,111,160,0.3);}
+.btn.ghost{background:transparent;border:1px solid rgba(255,111,160,0.18);color:var(--accent)}
+#final-message{display:none;margin-top:18px;color:var(--accent);animation:fadeIn 2s forwards}
+#finalGif{display:none;max-width:90%;max-height:300px;margin:16px auto;position:relative;z-index:2;animation:float 3s ease-in-out infinite;}
+.gif-anim{max-width:90%;max-height:300px;margin:16px 0;}
+@keyframes fadeIn{0%{opacity:0;transform:scale(0.9)}100%{opacity:1;transform:scale(1)}}
+@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-10px)}100%{transform:translateY(0)}}
+@media(max-width:768px){.screen{height:90%;padding:20px}.scene{padding:20px}h1{font-size:32px}p{font-size:16px}.btn{padding:10px 14px;font-size:14px}#finalGif{max-width:180px;max-height:200px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="screen">
+
+    <section id="scene1" class="scene active">
+      <h1>Hey Baby... I'm Sorry 💖</h1>
+      <p>Anjela, I fell asleep without telling you again. I know how much that hurt you. I never wanted to make you feel ignored.</p>
+      <img class="gif-anim" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmk0anRzZGlpNzliN2dqbDBidXRqd2Z0dmVwc2x2YmxrajV2NHdkZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PX6E0iX4x1O7fQ4pgt/giphy.gif" alt="Sorry Puppy GIF">
+      <div class="buttons"><button class="btn" id="next1">Next 💕</button></div>
+    </section>
+
+    <section id="scene2" class="scene">
+      <h1>You trusted me...</h1>
+      <p>I broke your trust again. I keep repeating the same mistake, and I know I’ve hurt you more than once. I’m so sorry, my love.</p>
+      <img class="gif-anim" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmk0anRzZGlpNzliN2dqbDBidXRqd2Z0dmVwc2x2YmxrajV2NHdkZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/V4O5jwcxICxOjlAZ1L/giphy.gif" alt="Sorry GIF">
+      <div class="buttons">
+        <button class="btn" id="next2">My Promise 💖</button>
+        <button class="btn ghost" id="back2">Back</button>
+      </div>
+    </section>
+
+    <section id="scene3" class="scene">
+      <h1>My Promise to You 💞</h1>
+      <p>I promise to never make you feel alone again. Even when I’m tired, I’ll always let you know. You mean everything to me, Anjela.</p>
+      <img class="gif-anim" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmk0anRzZGlpNzliN2dqbDBidXRqd2Z0dmVwc2x2YmxrajV2NHdkZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fV8iuSEwLQ6005diSh/giphy.gif" alt="Cute Cat Sorry GIF">
+      <div class="buttons">
+        <button class="btn" id="next3">Forgive Me? 🥺</button>
+        <button class="btn ghost" id="back3">Back</button>
+      </div>
+    </section>
+
+    <section id="scene4" class="scene">
+      <h1>Can you forgive me, Sweetheart? 💗</h1>
+      <p>Please, baby, give me one more chance. I’ll spend every day making sure you never feel hurt again.</p>
+      <img class="gif-anim" id="finalGif" alt="Love GIF">
+      <div class="buttons">
+        <button class="btn" id="yesBtn">Yes 💖</button>
+        <button class="btn ghost" id="noBtn">No 😢</button>
+      </div>
+      <div id="final-message"><h2 id="final-text"></h2></div>
+    </section>
+
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+  let currentScene=1;
+  function nextScene(n){
+    document.getElementById(`scene${currentScene}`).classList.remove('active');
+    document.getElementById(`scene${n}`).classList.add('active');
+    currentScene=n;
+    if(n===2)document.body.style.background='linear-gradient(135deg,#dff3ff,#a0d8ff)';
+    if(n===3)document.body.style.background='linear-gradient(135deg,#ffdce6,#ffe0f2)';
+    if(n===4)document.body.style.background='linear-gradient(135deg,#ffe0f2,#ffdce6)';
+  }
+  document.getElementById('next1').addEventListener('click',()=>nextScene(2));
+  document.getElementById('next2').addEventListener('click',()=>nextScene(3));
+  document.getElementById('back2').addEventListener('click',()=>nextScene(1));
+  document.getElementById('next3').addEventListener('click',()=>nextScene(4));
+  document.getElementById('back3').addEventListener('click',()=>nextScene(2));
+
+  const yesBtn=document.getElementById('yesBtn');
+  const noBtn=document.getElementById('noBtn');
+  const finalMsg=document.getElementById('final-message');
+  const finalText=document.getElementById('final-text');
+  const finalGif=document.getElementById('finalGif');
+
+  yesBtn.addEventListener('click',()=>{
+    finalGif.src='https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzFyNXRqa3pzaWltZnJuaGNvejBoOXBhdmV5dDhua3hsb2U4ZTA2NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RB46T9ysjzDEs/giphy.gif';
+    finalGif.style.display='block';
+    finalMsg.style.display='block';
+    finalText.textContent='Thank you, my Love 💞 I’ll never stop loving you.';
+  });
+
+  noBtn.addEventListener('click',()=>{
+    finalGif.src='https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmk0anRzZGlpNzliN2dqbDBidXRqd2Z0dmVwc2x2YmxrajV2NHdkZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fxU6WfJ8eembhmZBC6/giphy.gif';
+    finalGif.style.display='block';
+    finalMsg.style.display='block';
+    finalText.textContent='Please, Baby, forgive me 😢 I’ll never repeat it again!';
+  });
+});
+</script>
+</body>
+</html>
